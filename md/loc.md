@@ -1,4 +1,4 @@
-cloc|github.com/AlDanial/cloc v 2.06  T=1.43 s (262.2 files/s, 24572.1 lines/s)
+cloc|github.com/AlDanial/cloc v 2.06  T=1.66 s (226.3 files/s, 21219.6 lines/s)
 --- | ---
 
 File|blank|comment|code
@@ -11,8 +11,8 @@ src\PlainCEETimer\Countdown\Immersive\ImmersiveWindow.xaml.cs|119|0|603
 src\PlainCEETimer\UI\Controls\ListViewDialog.cs|100|6|523
 src\PlainCEETimer\UI\Controls\PlainCommonDialog.cs|90|0|521
 src\PlainCEETimer\WPF\Modules\SmoothScroll.ScrollAnimator.cs|88|0|516
+src\PlainCEETimer.Natives\Controls\PlainTimeSpanPick\PlainTimeSpanPick.UI.cpp|94|0|473
 src\PlainCEETimer\WPF\Appearance\Default.xaml|19|0|473
-src\PlainCEETimer.Natives\Controls\PlainTimeSpanPick\PlainTimeSpanPick.UI.cpp|93|0|462
 src\PlainCEETimer\WPF\Controls\AppWindow.cs|87|0|457
 src\PlainCEETimer.Natives\Controls\PlainTimeSpanPick\PlainTimeSpanPick.Core.cpp|87|0|431
 src\PlainCEETimer\Modules\App.cs|54|0|369
@@ -379,4 +379,4 @@ src\PlainCEETimer\UI\Core\IImmersiveServiceHub.cs|1|0|2
 src\PlainCEETimer\UI\HotKeyPressEventHandler.cs|1|0|2
 src\PlainCEETimer.Natives\pch.cpp|0|0|1
 --------|--------|--------|--------
-SUM:|5834|536|28777
+SUM:|5835|536|28788
