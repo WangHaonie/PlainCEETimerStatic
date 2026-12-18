@@ -1,4 +1,4 @@
-cloc|github.com/AlDanial/cloc v 2.06  T=0.94 s (399.5 files/s, 37455.6 lines/s)
+cloc|github.com/AlDanial/cloc v 2.06  T=1.25 s (300.7 files/s, 28131.3 lines/s)
 --- | ---
 
 File|blank|comment|code
@@ -63,12 +63,12 @@ src\PlainCEETimer\Modules\PlainConsole.cs|27|0|151
 src\PlainCEETimer.SourceGenerators\PropertyBackingFieldGenerator.cs|29|0|143
 src\PlainCEETimer\WPF\Modules\SmoothScroll.cs|25|0|143
 src\PlainCEETimer\Modules\Internals\DpiHelper.cs|15|0|130
+src\PlainCEETimer\Modules\ArrayEqualityComparer.cs|29|0|121
 src\PlainCEETimer\Modules\Extensions\Extensions.cs|24|0|119
 src\PlainCEETimer.Fody\ModuleWeaver.cs|29|0|118
 src\PlainCEETimer.Natives\Controls\PlainTimeSpanPick\PlainTimeSpanPick.h|26|0|118
 src\PlainCEETimer\Interop\NativeStringUni.cs|26|0|117
 src\PlainCEETimer\UI\Extensions\Extensions.cs|22|0|115
-src\PlainCEETimer\Modules\ArrayEqualityComparer.cs|27|0|114
 src\PlainCEETimer\WPF\Extensions\Extensions.cs|24|0|114
 src\PlainCEETimer\Modules\Linq\ArrayLinq.cs|29|9|110
 src\PlainCEETimer\UI\SystemMenu.cs|24|0|109
@@ -192,6 +192,7 @@ src\PlainCEETimer\UI\Dialogs\RulesManager.cs|7|0|34
 src\PlainCEETimer.SourceGenerators\Utils\SourceWriter.cs|8|0|33
 src\PlainCEETimer\Interop\FastStringBuffer.cs|8|0|33
 src\PlainCEETimer\Modules\Configuration\BorderColorObject.cs|8|0|33
+src\PlainCEETimer\Modules\HashCode.cs|8|0|33
 src\PlainCEETimer\Modules\JsonConverters\PointFormatConverter.cs|6|0|33
 src\PlainCEETimer\Countdown\CountdownManager.cs|9|0|32
 src\PlainCEETimer\Interop\Win32Controls.cs|11|20|32
@@ -201,7 +202,6 @@ src\PlainCEETimer\Modules\SystemVersion.cs|10|0|31
 src\PlainCEETimer\WPF\Converters\ColorOpacityToBrushConverter.cs|5|0|31
 src\PlainCEETimer.SourceGenerators\ReflectionGenerator.cs|6|1|30
 src\PlainCEETimer\Modules\Internals\LabelInternals.cs|7|0|30
-src\PlainCEETimer\Modules\HashCode.cs|7|0|29
 src\PlainCEETimer\Modules\JsonConverters\ExamTimeConverter.cs|4|0|29
 src\PlainCEETimer\Modules\Extensions\UnsafeExtensions.cs|5|0|28
 src\PlainCEETimer\UI\Colors.cs|2|0|28
@@ -337,6 +337,7 @@ src\PlainCEETimer\WPF\Modules\Enums.cs|1|0|7
 src\PlainCEETimer\Countdown\CountdownBuildResult.cs|2|0|6
 src\PlainCEETimer\Countdown\ExamSwitchedEventArgs.cs|2|0|6
 src\PlainCEETimer\Countdown\PhParsedToken.cs|1|0|6
+src\PlainCEETimer\Modules\IHashCodeBuilder.cs|2|0|6
 src\PlainCEETimer\Modules\Internals\CallerArgumentExpressionAttribute.cs|1|0|6
 src\PlainCEETimer\Modules\SystemSettingChangedEventArgs.cs|2|0|6
 src\PlainCEETimer\UI\Core\IBorderColorService.cs|2|0|6
@@ -379,4 +380,4 @@ src\PlainCEETimer\UI\Core\IImmersiveServiceHub.cs|1|0|2
 src\PlainCEETimer\UI\HotKeyPressEventHandler.cs|1|0|2
 src\PlainCEETimer.Natives\pch.cpp|0|0|1
 --------|--------|--------|--------
-SUM:|5835|536|28788
+SUM:|5840|536|28805
