@@ -1,4 +1,4 @@
-cloc|github.com/AlDanial/cloc v 2.06  T=1.33 s (282.7 files/s, 26448.8 lines/s)
+cloc|github.com/AlDanial/cloc v 2.06  T=1.34 s (281.2 files/s, 26311.5 lines/s)
 --- | ---
 
 File|blank|comment|code
@@ -21,8 +21,8 @@ src\PlainCEETimer\UI\Controls\ColorBlock.cs|56|0|360
 src\PlainCEETimer\WPF\ViewModels\ImmersiveViewModel.cs|71|0|340
 src\PlainCEETimer.Natives\Win32UI\Control.cpp|70|6|326
 src\PlainCEETimer\Modules\Configuration\ConfigValidator.cs|53|0|326
-src\PlainCEETimer\Interop\Win32UI.cs|115|5|291
-src\PlainCEETimer\Interop\Structs.cs|68|12|290
+src\PlainCEETimer\Interop\Win32UI.cs|116|5|296
+src\PlainCEETimer\Interop\Structs.cs|67|12|286
 src\PlainCEETimer\UI\Controls\PlainTimeSpanPicker.cs|50|0|270
 src\PlainCEETimer\UI\Controls\PlainDateTimePicker.cs|42|0|269
 src\PlainCEETimer\UI\FullScreenTracker.cs|53|0|262
@@ -380,4 +380,4 @@ src\PlainCEETimer\UI\Core\IImmersiveServiceHub.cs|1|0|2
 src\PlainCEETimer\UI\HotKeyPressEventHandler.cs|1|0|2
 src\PlainCEETimer.Natives\pch.cpp|0|0|1
 --------|--------|--------|--------
-SUM:|5840|536|28805
+SUM:|5840|536|28806
