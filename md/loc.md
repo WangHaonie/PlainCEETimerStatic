@@ -1,4 +1,4 @@
-cloc|github.com/AlDanial/cloc v 2.06  T=1.41 s (267.0 files/s, 25000.0 lines/s)
+cloc|github.com/AlDanial/cloc v 2.06  T=0.95 s (394.1 files/s, 36922.5 lines/s)
 --- | ---
 
 File|blank|comment|code
@@ -7,7 +7,7 @@ src\PlainCEETimer\UI\Forms\SettingsForm.cs|144|0|1072
 src\PlainCEETimer.Natives\Win32UI\Theme.cpp|197|28|1024
 src\PlainCEETimer\UI\Controls\AppForm.cs|147|64|711
 src\PlainCEETimer\WPF\ViewModels\MainViewModel.cs|130|0|677
-src\PlainCEETimer\Countdown\Immersive\ImmersiveWindow.xaml.cs|119|0|603
+src\PlainCEETimer\Countdown\Immersive\ImmersiveWindow.xaml.cs|122|0|621
 src\PlainCEETimer\UI\Controls\ListViewDialog.cs|100|6|523
 src\PlainCEETimer\UI\Controls\PlainCommonDialog.cs|90|0|521
 src\PlainCEETimer\WPF\Modules\SmoothScroll.ScrollAnimator.cs|88|0|516
@@ -50,7 +50,7 @@ src\PlainCEETimer\Countdown\CountdownRule.cs|40|0|171
 src\PlainCEETimer\Countdown\DefaultCountdownBuilder.cs|24|0|166
 src\PlainCEETimer\Countdown\Exam.cs|36|0|166
 src\PlainCEETimer.Natives\Images.h|28|0|165
-src\PlainCEETimer\Countdown\Immersive\ImmersiveWindow.xaml|5|0|165
+src\PlainCEETimer\Countdown\Immersive\ImmersiveWindow.xaml|5|0|164
 src\PlainCEETimer\UI\Controls\PlainLabel.cs|32|0|159
 src\PlainCEETimer.Natives\Win32\IATHook.h|34|9|158
 src\PlainCEETimer\UI\ThemeManager.cs|35|9|158
@@ -380,4 +380,4 @@ src\PlainCEETimer\UI\Core\IImmersiveServiceHub.cs|1|0|2
 src\PlainCEETimer\UI\HotKeyPressEventHandler.cs|1|0|2
 src\PlainCEETimer.Natives\pch.cpp|0|0|1
 --------|--------|--------|--------
-SUM:|5846|536|28828
+SUM:|5849|536|28845
