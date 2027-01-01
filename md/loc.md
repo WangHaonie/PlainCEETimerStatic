@@ -1,4 +1,4 @@
-cloc|github.com/AlDanial/cloc v 2.06  T=0.95 s (394.1 files/s, 36922.5 lines/s)
+cloc|github.com/AlDanial/cloc v 2.06  T=1.64 s (229.1 files/s, 21473.0 lines/s)
 --- | ---
 
 File|blank|comment|code
@@ -13,7 +13,7 @@ src\PlainCEETimer\UI\Controls\PlainCommonDialog.cs|90|0|521
 src\PlainCEETimer\WPF\Modules\SmoothScroll.ScrollAnimator.cs|88|0|516
 src\PlainCEETimer.Natives\Controls\PlainTimeSpanPick\PlainTimeSpanPick.UI.cpp|94|0|473
 src\PlainCEETimer\WPF\Appearance\Default.xaml|19|0|473
-src\PlainCEETimer\WPF\Controls\AppWindow.cs|87|0|457
+src\PlainCEETimer\WPF\Controls\AppWindow.cs|89|0|463
 src\PlainCEETimer.Natives\Controls\PlainTimeSpanPick\PlainTimeSpanPick.Core.cpp|87|0|431
 src\PlainCEETimer\Modules\App.cs|55|0|374
 src\PlainCEETimer\WPF\Controls\FontFamilyInputBox.cs|72|0|363
@@ -380,4 +380,4 @@ src\PlainCEETimer\UI\Core\IImmersiveServiceHub.cs|1|0|2
 src\PlainCEETimer\UI\HotKeyPressEventHandler.cs|1|0|2
 src\PlainCEETimer.Natives\pch.cpp|0|0|1
 --------|--------|--------|--------
-SUM:|5849|536|28845
+SUM:|5851|536|28851
