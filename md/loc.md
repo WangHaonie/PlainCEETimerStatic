@@ -1,11 +1,11 @@
-cloc|github.com/AlDanial/cloc v 2.06  T=1.64 s (229.1 files/s, 21473.0 lines/s)
+cloc|github.com/AlDanial/cloc v 2.06  T=1.49 s (253.0 files/s, 23719.1 lines/s)
 --- | ---
 
 File|blank|comment|code
 :-------|-------:|-------:|-------:
 src\PlainCEETimer\UI\Forms\SettingsForm.cs|144|0|1072
 src\PlainCEETimer.Natives\Win32UI\Theme.cpp|197|28|1024
-src\PlainCEETimer\UI\Controls\AppForm.cs|147|64|711
+src\PlainCEETimer\UI\Controls\AppForm.cs|148|64|718
 src\PlainCEETimer\WPF\ViewModels\MainViewModel.cs|130|0|677
 src\PlainCEETimer\Countdown\Immersive\ImmersiveWindow.xaml.cs|122|0|621
 src\PlainCEETimer\UI\Controls\ListViewDialog.cs|100|6|523
@@ -13,7 +13,7 @@ src\PlainCEETimer\UI\Controls\PlainCommonDialog.cs|90|0|521
 src\PlainCEETimer\WPF\Modules\SmoothScroll.ScrollAnimator.cs|88|0|516
 src\PlainCEETimer.Natives\Controls\PlainTimeSpanPick\PlainTimeSpanPick.UI.cpp|94|0|473
 src\PlainCEETimer\WPF\Appearance\Default.xaml|19|0|473
-src\PlainCEETimer\WPF\Controls\AppWindow.cs|89|0|463
+src\PlainCEETimer\WPF\Controls\AppWindow.cs|90|0|470
 src\PlainCEETimer.Natives\Controls\PlainTimeSpanPick\PlainTimeSpanPick.Core.cpp|87|0|431
 src\PlainCEETimer\Modules\App.cs|55|0|374
 src\PlainCEETimer\WPF\Controls\FontFamilyInputBox.cs|72|0|363
@@ -380,4 +380,4 @@ src\PlainCEETimer\UI\Core\IImmersiveServiceHub.cs|1|0|2
 src\PlainCEETimer\UI\HotKeyPressEventHandler.cs|1|0|2
 src\PlainCEETimer.Natives\pch.cpp|0|0|1
 --------|--------|--------|--------
-SUM:|5851|536|28851
+SUM:|5853|536|28865
